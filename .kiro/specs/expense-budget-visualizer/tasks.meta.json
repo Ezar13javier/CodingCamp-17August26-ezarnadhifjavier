@@ -1,0 +1,330 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold the three project files": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277560295
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277580620
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277688261
+      }
+    ],
+    "2.1 Write the Constants section in `js/app.js`": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277560572
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277693773
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277741642
+      }
+    ],
+    "2.2 Write `createTransaction(name, amount, category)`": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277560697
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277694447
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277742166
+      }
+    ],
+    "3.1 Write `validateForm(name, rawAmount)` in the Validator section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277560883
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277748559
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277806193
+      }
+    ],
+    "4.1 Write `loadTransactions()` in the Storage section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277561317
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277749315
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277806684
+      }
+    ],
+    "4.2 Write `saveTransactions(list)` in the Storage section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277561421
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277750223
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277807448
+      }
+    ],
+    "5.1 Write `calculateBalance(list)` in the Calculations section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277561614
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277838272
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278190308
+      }
+    ],
+    "5.2 Write `calculateCategoryTotals(list)` in the Calculations section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277562526
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277839265
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278191271
+      }
+    ],
+    "6. Checkpoint — core logic complete": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277563397
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278199943
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278212576
+      }
+    ],
+    "7.1 Write `renderTransactionList(list)` in the Rendering section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277563706
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278223009
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278305512
+      }
+    ],
+    "7.3 Write `renderBalance(balance)` in the Rendering section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277564226
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278224151
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278306252
+      }
+    ],
+    "7.4 Write helper functions `clearErrors()`, `showFieldError(fieldId, message)`, and `showStorageError(message)` in the Rendering section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277564537
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278224255
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278306596
+      }
+    ],
+    "8.1 Write `renderChart(totals)` in the Rendering section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277564721
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278313471
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278382987
+      }
+    ],
+    "9.1 Write `renderAll()` orchestrator in the Rendering section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277564925
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278389826
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278434703
+      }
+    ],
+    "9.2 Write `handleFormSubmit(e)` in the Event Handlers section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277565497
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278440307
+      }
+    ],
+    "9.4 Write `handleDeleteClick(e)` in the Event Handlers section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277565919
+      },
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278441410
+      }
+    ],
+    "10.1 Write `init()` in the Bootstrap section": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277566102
+      }
+    ],
+    "10.2 Clear individual field errors on `input` events": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277566671
+      }
+    ],
+    "10.3 Write `css/style.css` — layout and component styles": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277567244
+      }
+    ],
+    "11. Final checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277567523
+      }
+    ],
+    "2. Implement JS constants and the Transaction data model": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277742262
+      }
+    ],
+    "3. Implement the Validator": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277806378
+      }
+    ],
+    "4. Implement the Storage layer": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787277807573
+      }
+    ],
+    "5. Implement the Calculation layer": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278191675
+      }
+    ],
+    "8. Implement Chart.js integration (`renderChart`)": [
+      {
+        "executionId": "ce9819a7-369e-44c2-a5d8-26b698ef8431",
+        "chatSessionId": "sess_af2a3b87-1ee5-4ce2-9e28-0ec222216cc6",
+        "timestamp": 1787278383547
+      }
+    ]
+  }
+}

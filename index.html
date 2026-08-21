@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense and Budget Visualizer</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Expense Tracker</h1>
+      <div id="balance-display">
+        <span class="balance-label">Total Spent</span>
+        <span id="balance-amount">$0.00</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="form-section" aria-label="Add Transaction">
+        <h2>Add Expense</h2>
+        <form id="transaction-form" novalidate>
+          <div class="field-group">
+            <label for="item-name">Item Name</label>
+            <input id="item-name" type="text" maxlength="100" autocomplete="off" />
+            <span class="field-error" id="item-name-error" role="alert" aria-live="polite"></span>
+          </div>
+          <div class="field-group">
+            <label for="amount">Amount</label>
+            <input id="amount" type="number" min="0.01" step="0.01" />
+            <span class="field-error" id="amount-error" role="alert" aria-live="polite"></span>
+          </div>
+          <div class="field-group">
+            <label for="category">Category</label>
+            <select id="category">
+              <option value="Food">Food</option>
+              <option value="Transport">Transport</option>
+              <option value="Fun">Fun</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-primary">Add Expense</button>
+        </form>
+        <div id="storage-error" class="storage-error" role="alert" aria-live="assertive" hidden></div>
+      </section>
+
+      <section class="list-section" aria-label="Transaction History">
+        <h2>Transactions</h2>
+        <ul id="transaction-list" aria-label="expense list"></ul>
+        <p id="empty-state" class="empty-state" hidden>No transactions recorded yet.</p>
+      </section>
+
+      <section class="chart-section" aria-label="Spending Breakdown">
+        <h2>Spending by Category</h2>
+        <div class="chart-container">
+          <canvas id="expense-chart" aria-label="Pie chart of spending by category" role="img"></canvas>
+          <p id="chart-empty-state" class="chart-empty" hidden>No data to display.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
